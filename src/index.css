@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  /* Palet Warna JuaLn (Tema Hitam & Merah) */
+  --color-jualn-bg: #F3F4F6;       /* Abu-abu terang agar kontras dengan elemen putih (setara gray-100) */
+  --color-jualn-black: #111827;    /* Hitam elegan (setara gray-900 di Tailwind) */
+  --color-jualn-red: #DC2626;      /* Merah utama untuk CTA/Promo (setara red-600) */
+  --color-jualn-darkred: #991B1B;  /* Merah gelap untuk efek hover (setara red-800) */
+  
+  /* Font Utama */
+  --font-sans: 'Poppins', sans-serif;
+
+  /* Efek Bayangan (Shadow) Modern */
+  --shadow-card: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+  --shadow-card-hover: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+body {
+  background-color: var(--color-jualn-bg);
+  color: var(--color-jualn-black);
+  -webkit-font-smoothing: antialiased;
+}
